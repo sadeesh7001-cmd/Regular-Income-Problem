@@ -1,0 +1,37 @@
+rider_id,bill,amount,frequency,due_day
+R0001,Rent,1000,monthly,10
+R0001,Bike EMI,1100,monthly,7
+R0001,Phone recharge,299,every_28_days,13
+R0001,School fees,4300,june_december,10
+R0002,Rent,4400,monthly,5
+R0002,EV rental,1500,weekly,0
+R0002,Phone recharge,299,every_28_days,22
+R0002,School fees,5000,june_december,10
+R0002,Money sent home,3800,monthly,2
+R0002,Loan repayment,800,weekly,0
+R0003,Rent,1100,monthly,1
+R0003,Phone recharge,299,every_28_days,3
+R0003,Money sent home,1100,monthly,2
+R0004,Rent,1100,monthly,10
+R0004,Phone recharge,299,every_28_days,27
+R0004,School fees,2300,june_december,10
+R0005,Rent,4500,monthly,1
+R0005,Bike EMI,1700,monthly,15
+R0005,Phone recharge,299,every_28_days,18
+R0005,Money sent home,1700,monthly,5
+R0006,Rent,1300,monthly,1
+R0006,Phone recharge,299,every_28_days,12
+R0007,Rent,1700,monthly,5
+R0007,Phone recharge,299,every_28_days,13
+R0008,Rent,1600,monthly,5
+R0008,Bike EMI,1600,monthly,5
+R0008,Phone recharge,299,every_28_days,26
+R0008,Money sent home,1000,monthly,1
+R0009,Rent,4900,monthly,5
+R0009,Phone recharge,299,every_28_days,20
+R0009,School fees,10700,june_december,10
+R0009,Money sent home,4900,monthly,5
+R0010,Rent,4000,monthly,1
+R0010,Phone recharge,299,every_28_days,5
+R0010,Money sent home,1500,monthly,1
+R0010,Loan repayment,900,weekly,0
